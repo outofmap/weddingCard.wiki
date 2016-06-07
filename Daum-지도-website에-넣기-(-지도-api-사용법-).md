@@ -1,4 +1,4 @@
-## daum 지도 web api 사용하기 
+## How to use daum map api
  
 ### daum 지도 web api 사이트에서 api 키 발급 받기. 
 app 만들기 = api 키 발급 받기 이다. api 키 발급 버튼은 아무리 찾아다녀도 없다. (ㅠㅠ헷갈리는 UX때문에 찾느라 고생함.)   
