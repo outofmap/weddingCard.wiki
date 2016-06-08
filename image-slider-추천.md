@@ -1,0 +1,1 @@
+reponsive image slider를 찾아 헤맸다.
