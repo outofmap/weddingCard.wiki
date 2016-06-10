@@ -56,13 +56,13 @@ git clone [나의 git respository url]
 npm install
 ````
 명령어를 프로젝트의 root directory에서 root directory에 package.json이 존재하는 상태일 때 입력한다.
-그러면 package.json에 있는 library들을 알아서 install해준다 !! (yeah~!!) 
+그러면 package.json에 있는 library들을 알아서 install해준다 !! (yeah~!!)     
 * 프로젝트의 root directory?? git clone해서 생겨난 directory 이름이 nodeproject라면 여기가 프로젝트의 root directory이다.
 이 디렉토리에 package.json이 있다면 여기에서 npm install하면 된당!! 그래도 모르겠으면, pwd 를 입력해보자 지금 있는곳의 path를 알려줌. 
 
-##### mysql의 db와 table을 local과 동일하게 해주자. 
-* sql 파일을 실행해서 local과 동일한 database와 table을 셋팅하는 법 
-잠깐, 지금 uft8 설정을 마치지 않았다면 그것부터 하라. 그렇지 않으면 한글데이터를 넣더라도 모조리 깨질것이고,처음부터 다시해야할 것이다. 
+##### sql 파일을 실행해서 local과 동일한 database와 table을 셋팅하는 법 
+* 잠깐, 지금 uft8 설정을 마치지 않았다면 그것부터 하라.      
+그렇지 않으면 한글데이터를 넣더라도 모조리 깨질것이고,처음부터 다시해야할 것이다. 
 
 sql파일이 있는 곳에서 pwd로 경로를 확인, 복사해두자. 
 mysql에 접속한다. (mysql -u사용자 -p)
