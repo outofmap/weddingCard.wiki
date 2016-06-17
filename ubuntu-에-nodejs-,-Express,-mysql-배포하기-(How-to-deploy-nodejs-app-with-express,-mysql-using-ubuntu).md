@@ -75,8 +75,9 @@ ex) source /home/demo/start.sql
 
 ##### nodejs script파일에서 port설정
 port를 개발용으로 80을 쓰고있지않았을 것이다. 3000,7000,8000 등을 썼다면,실제 배포에서는 80으로 바꾸고 싶을 것이다. 
-만약 안 바꿔도 되면 port 80으로 바꾸기를 하지 않아도 된다. 
-[nodejs 80 port](https://github.com/outofmap/weddingCard/wiki/Nodejs-ubuntu-14.04%EC%97%90-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0-with-DigitalOcean) 나의 삽질기록을 참조해 80으로 바꿔주자. 
+만약 안 바꿔도 되면 port 80으로 바꾸기를 하지 않아도 된다.      
+[nodejs 80 port](https://github.com/outofmap/weddingCard/wiki/Nodejs-ubuntu-14.04%EC%97%90-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0-with-DigitalOcean)      
+나의 삽질기록을 참조해 80으로 바꿔주자. 
 단, nginx를 택했다면 이 과정을 하지 않고 nginx설정을 하면 될 것이다. (아마도...)
 
 ##### mysql 접속정보 수정
